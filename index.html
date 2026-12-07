@@ -136,12 +136,12 @@
 
 <section>
   <h2>In short</h2>
-  <p>We do not use advertising, analytics or tracking. We do not sell your information or share it for advertising. This test build sends nothing about you to us. A few things use more than the app itself, and only when you choose them: speaking to it, showing your own calendar, reminders or health data, opening directions, and calling or messaging someone you pick. Each is explained below.</p>
+  <p>We do not use advertising, analytics or tracking. We do not sell your information or share it for advertising. Today's test build sends nothing about you to us. Signing in is built and not switched on yet; what it will send is set out below, before it is. A few things use more than the app itself, and only when you choose them: speaking to it, showing your own calendar, reminders or health data, opening directions, and calling or messaging someone you pick. Each is explained below.</p>
 </section>
 
 <section>
   <h2>What stays on your phone</h2>
-  <p>Everything you put into the app. There is no account and no sign-in.</p>
+  <p>Everything you put into the app. Today's test build has no account and no sign-in.</p>
   <ul>
     <li><strong>Your set-up choices</strong> (your name if you give one, colour, text size, contrast, sound) are kept on your phone only.</li>
     <li><strong>Your pages and what you enter in them</strong> (list items, numbers, notes) are kept on your phone only.</li>
@@ -208,8 +208,32 @@
 </section>
 
 <section>
-  <h2>What will change, and how you will know</h2>
-  <p>A later build will let you sign in with Apple or Google and keep your pages on our server, so they follow you to your other devices and to a web browser, and may use an AI model on a server to make richer pages from what you type. That is the first time anything will be sent to us. Before any build does that, this page will be changed to say exactly what is sent, where it goes, how long it is kept and who can read it, and the app will tell you before you use those parts.</p>
+  <h2>Signing in, when it is switched on</h2>
+  <p>A later test build will let you sign in with Apple or Google, so your pages can follow you to your other devices and to a web browser. Signing in will be your choice: the app works without it, as it does today.</p>
+  <ul>
+    <li><strong>What Apple or Google tell us.</strong> We ask them for one thing: proof that it is you. We do not ask for your name, your email address, your contacts or anything else. The proof they send can carry your email address; we check the proof and do not keep the address.</li>
+    <li><strong>What we keep.</strong> A number Apple or Google use for you with this app, so we know you next time. The name of each signed-in device, such as "iPhone". A short history of sign-ins and sign-outs with their times. Codes that keep each device signed in for up to 60 days, stored in a scrambled form.</li>
+    <li><strong>Your pages.</strong> Pages you choose to keep on our server are stored there with their earlier versions. What you enter in a page (your list items, numbers and notes) stays on your phone.</li>
+    <li><strong>Where it is kept.</strong> On our own server and database at Google Cloud. Only the developer can reach them. We do not sell this information, share it for advertising or use it to track you.</li>
+    <li><strong>How long.</strong> Until you delete your account.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Pages made by an AI model on our server</h2>
+  <p>This is built and not switched on. When it is, and only if you are signed in and ask for it, the app will send a short description of the page you want and your display choices (text size, contrast, layout) to our server, which passes them to Claude, an AI model made by Anthropic, to draw up the page. The model sends back a description of a page, never code. We check it before your phone draws it.</p>
+  <p>We keep the page that was made. We do not keep the words you sent or the model's reply. For each request we keep a record with no words in it: the time, how large the request was and what it cost. Anthropic handles what is sent to it under its own terms for business customers. The app will tell you before the first time anything is sent.</p>
+</section>
+
+<section>
+  <h2>Deleting your account</h2>
+  <p>"Delete account" in the app's settings erases your account from our server at once: the number Apple or Google use for you, your signed-in devices, your sign-in history, every page kept on our server with its versions, and the records of your requests. The only thing left is a running total of what the AI model has cost, which is tied to nobody. Pages on your phone stay on your phone until you delete them or the app.</p>
+  <p>If you sign in again afterwards you start with a new, empty account. If you signed in with Apple, you can also remove Selv under Sign in with Apple in your iPhone's Settings.</p>
+</section>
+
+<section>
+  <h2>How you will know</h2>
+  <p>Before a build switches on signing in or the AI model on our server, this page will be changed to say so, with the date at the top, and the app will tell you before you use those parts.</p>
 </section>
 
 <section>
